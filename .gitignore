@@ -1,0 +1,22 @@
+# Ambiente virtual
+venv/
+
+# Resultados gerados
+# q1-atv1-va1/resultados/
+# q2-atv1-va1/resultados/
+# q3-atv1-va1/resultados/
+
+# Arquivos Python compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Outros arquivos temporários
+*.swp
+*.bak
+*.tmp
+*.log
+
+# Configurações do VSCode
+.vscode/
