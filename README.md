@@ -1,54 +1,39 @@
-# Processamento de Imagens - Atividade 1
+# Repositório de Estudos - Processamento de Imagens
 
-## Estrutura do Projeto
+Este repositório reúne atividades, exercícios e experimentos desenvolvidos para a disciplina de Processamento de Imagens. O objetivo é centralizar o aprendizado prático, com scripts e exemplos de manipulação, análise e geração de imagens utilizando Python e bibliotecas como OpenCV, Pillow e numpy.
+
+## Estrutura Geral
 
 ```
-├── data/
-│   ├── imagens utilizadas
-├── q1-atv1-va1/
-│   ├── q1-atv1-va1.py
-│   └── resultados/
-├── q2-atv1-va1/
-│   ├── q2-atv1-va1.py
-│   └── resultados/
-├── q3-atv1-va1/
-│   ├── q3-atv1-va1.py
-│   └── resultados/
-└── README.md
+├── data/                  # Imagens de apoio para as atividades
+├── atv1-va1-vitoria/      # Atividade 1 - scripts e resultados
+├── atv2-va1-vitoria/      # Atividade 2 - scripts e resultados
+├── ...                    # Outras atividades futuras
+├── README.md              # Este arquivo
+└── .gitignore             # Arquivos e pastas ignorados pelo git
 ```
 
-## Instalação dos requisitos
+Cada pasta de atividade contém seu próprio README com instruções específicas, scripts para cada questão e uma pasta `resultados` para as imagens geradas.
 
-O projeto utiliza Python 3 e as seguintes bibliotecas:
-- Pillow
-- OpenCV (opencv-python)
+## Requisitos Gerais
+- Python 3
 - numpy
+- OpenCV (opencv-python)
+- Pillow (para algumas atividades)
 
-Para instalar, execute:
+## Como executar
 
-```powershell
-python -m venv venv
-venv\Scripts\activate
-pip install pillow opencv-python numpy
-```
-
-## Descrição dos arquivos
-
-- **q1-atv1-va1/q1-atv1-va1.py**: Cria duas imagens: uma preta (28x28) e outra azul (256x256), salvando-as em `resultados`.
-- **q2-atv1-va1/q2-atv1-va1.py**: Carrega todas as imagens da pasta `data` e salva versões em RGB, BGR e tons de cinza em `resultados`.
-- **q3-atv1-va1/q3-atv1-va1.py**: Recorta uma sub-região de cada imagem da pasta `data` (padrão 128x128 pixels do canto superior esquerdo) e salva em `resultados`.
-
-## Como executar os scripts
-
-1. Ative o ambiente virtual:
+1. Crie e ative um ambiente virtual:
    ```powershell
+   python -m venv venv
    venv\Scripts\activate
    ```
-2. Execute o script desejado:
+2. Instale as dependências:
    ```powershell
-   python q1-atv1-va1/q1-atv1-va1.py
-   python q2-atv1-va1/q2-atv1-va1.py
-   python q3-atv1-va1/q3-atv1-va1.py
+   pip install numpy opencv-python pillow
    ```
+3. Siga as instruções de cada atividade para executar os scripts e gerar os resultados.
 
-Os resultados serão salvos nas respectivas pastas `resultados` de cada questão.
+---
+
+Este repositório é de uso acadêmico e serve como base para estudos, testes e desenvolvimento de soluções em Processamento de Imagens.
